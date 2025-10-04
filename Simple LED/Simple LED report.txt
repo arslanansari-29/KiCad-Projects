@@ -1,0 +1,31 @@
+Info: Processing symbol 'D1:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Total warnings: 0, errors: 0.
+Added D1 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to D1.
+Changed D1 value from LED_D5.0mm to LED.
+Updated D1 symbol association from  to /3bae3ee6-4a08-4d11-828e-882f4df6b53b.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'Simple LED.kicad_sch'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net GND.
+Connected D1 pin 2 to GND.
+Add net Net-(D1-K).
+Connected D1 pin 1 to Net-(D1-K).
+Added R1 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R1.
+Changed R1 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 330.
+Updated R1 symbol association from  to /08489295-527d-4efe-994f-4a2ac941bdce.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'Simple LED.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to Net-(D1-K).
+Add net VCC.
+Connected R1 pin 2 to VCC.
+
+
+
+
+Info: Total warnings: 0, errors: 0.

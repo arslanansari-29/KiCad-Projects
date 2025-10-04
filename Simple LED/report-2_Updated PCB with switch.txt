@@ -1,0 +1,22 @@
+Info: Processing symbol 'D1:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'SW1:Button_Switch_THT:SW_PUSH_6mm_H5mm'.
+Info: Total warnings: 0, errors: 0.
+Add net Net-(SW1-B).
+Reconnected R1 pin 2 from VCC to Net-(SW1-B).
+Added SW1 (footprint 'Button_Switch_THT:SW_PUSH_6mm_H5mm').
+Changed REF** reference designator to SW1.
+Changed SW1 value from SW_PUSH_6mm_H5mm to SW_SPST.
+Updated SW1 symbol association from  to /51fdce44-564c-459f-b06c-c93d0a57a672.
+Updated SW1 fields.
+Updated SW1 sheetname to '/'.
+Updated SW1 sheetfile to 'Simple LED.kicad_sch'.
+Connected SW1 pin 1 to VCC.
+Connected SW1 pin 2 to Net-(SW1-B).
+Connected SW1 pin 1 to VCC.
+Connected SW1 pin 2 to Net-(SW1-B).
+
+
+
+
+Info: Total warnings: 0, errors: 0.

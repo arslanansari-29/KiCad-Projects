@@ -1,0 +1,263 @@
+Info: Processing symbol 'BT1:Battery:BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032'.
+Info: Processing symbol 'C1:Capacitor_THT:CP_Radial_D5.0mm_P2.50mm'.
+Info: Processing symbol 'J1:Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical'.
+Info: Processing symbol 'LED4:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED1:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED8:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED7:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED6:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED3:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED2:LED_THT:LED_D5.0mm'.
+Info: Processing symbol 'LED5:LED_THT:LED_D5.0mm'.
+Info: Total warnings: 0, errors: 0.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R3:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R4:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R5:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R6:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'SW1:Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q'.
+Info: Processing symbol 'R7:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'R8:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal'.
+Info: Processing symbol 'U1:Package_DIP:DIP-8_W7.62mm'.
+Connected BT1 pin 2 to GND.
+Added C1 (footprint 'Capacitor_THT:CP_Radial_D5.0mm_P2.50mm').
+Changed REF** reference designator to C1.
+Changed C1 value from CP_Radial_D5.0mm_P2.50mm to 10uF.
+Updated C1 symbol association from  to /da9f8e49-43c4-4a06-bb1d-cd3a9a8801b3.
+Updated C1 fields.
+Updated C1 sheetname to '/'.
+Updated C1 sheetfile to 'Heart PCB.kicad_sch'.
+Updated C1 footprint filters to 'CP_*'.
+Connected C1 pin 2 to GND.
+Connected C1 pin 1 to +3V0.
+Added J1 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical').
+Changed REF** reference designator to J1.
+Changed J1 value from PinHeader_2x03_P2.54mm_Vertical to ISP.
+Updated J1 symbol association from  to /bb60f911-8717-492d-a5bd-0c20bd99d392.
+Updated J1 fields.
+Updated J1 sheetname to '/'.
+Updated J1 sheetfile to 'Heart PCB.kicad_sch'.
+Updated J1 footprint filters to 'Connector*:*_2x??_*'.
+Connected J1 pin 4 to Net-(J1-Pin_4).
+Add net Net-(J1-Pin_5).
+Connected J1 pin 5 to Net-(J1-Pin_5).
+Connected J1 pin 6 to GND.
+Connected J1 pin 2 to +3V0.
+Add net Net-(J1-Pin_1).
+Connected J1 pin 1 to Net-(J1-Pin_1).
+Add net Net-(J1-Pin_3).
+Connected J1 pin 3 to Net-(J1-Pin_3).
+Added LED1 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED1.
+Changed LED1 value from LED_D5.0mm to Red LED.
+Updated LED1 symbol association from  to /bbe603c2-3180-4b82-9f29-27823f5dde5b.
+Updated LED1 fields.
+Updated LED1 sheetname to '/'.
+Updated LED1 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected LED1 pin 1 to GND.
+Add net Net-(LED1-A).
+Connected LED1 pin 2 to Net-(LED1-A).
+Added LED2 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED2.
+Changed LED2 value from LED_D5.0mm to Red LED.
+Updated LED2 symbol association from  to /88f3a26c-ba41-4844-8a3d-e57c966993cf.
+Updated LED2 fields.
+Updated LED2 sheetname to '/'.
+Updated LED2 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED2 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected LED2 pin 1 to GND.
+Add net Net-(LED2-A).
+Connected LED2 pin 2 to Net-(LED2-A).
+Added LED3 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED3.
+Changed LED3 value from LED_D5.0mm to Red LED.
+Updated LED3 symbol association from  to /797c8316-4d60-4158-856c-df8d185ed20b.
+Updated LED3 fields.
+Updated LED3 sheetname to '/'.
+Updated LED3 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED3 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected LED3 pin 1 to GND.
+Add net Net-(LED3-A).
+Connected LED3 pin 2 to Net-(LED3-A).
+Added LED4 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED4.
+Changed LED4 value from LED_D5.0mm to Red LED.
+Updated LED4 symbol association from  to /9e915c13-b842-4b72-b326-8fae5ce0ac65.
+Updated LED4 fields.
+Updated LED4 sheetname to '/'.
+Updated LED4 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED4 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(LED4-A).
+Connected LED4 pin 2 to Net-(LED4-A).
+Connected LED4 pin 1 to GND.
+Added LED5 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED5.
+Changed LED5 value from LED_D5.0mm to Red LED.
+Updated LED5 symbol association from  to /4f593ee8-efe2-45e3-9211-eed00e56c680.
+Updated LED5 fields.
+Updated LED5 sheetname to '/'.
+Updated LED5 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED5 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(LED5-A).
+Connected LED5 pin 2 to Net-(LED5-A).
+Connected LED5 pin 1 to GND.
+Added LED6 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED6.
+Changed LED6 value from LED_D5.0mm to Red LED.
+Updated LED6 symbol association from  to /a689d3da-2ec2-44ce-ac07-80a0669f139c.
+Updated LED6 fields.
+Updated LED6 sheetname to '/'.
+Updated LED6 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED6 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(LED6-A).
+Connected LED6 pin 2 to Net-(LED6-A).
+Connected LED6 pin 1 to GND.
+Added LED7 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED7.
+Changed LED7 value from LED_D5.0mm to Red LED.
+Updated LED7 symbol association from  to /6a2841f5-1140-4489-8b88-cfd8c0ce39e9.
+Updated LED7 fields.
+Updated LED7 sheetname to '/'.
+Updated LED7 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED7 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(LED7-A).
+Connected LED7 pin 2 to Net-(LED7-A).
+Connected LED7 pin 1 to GND.
+Added LED8 (footprint 'LED_THT:LED_D5.0mm').
+Changed REF** reference designator to LED8.
+Changed LED8 value from LED_D5.0mm to Red LED.
+Add net Net-(J1-Pin_4).
+Updated LED8 fields.
+Updated LED8 sheetname to '/'.
+Updated LED8 sheetfile to 'Heart PCB.kicad_sch'.
+Updated LED8 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected LED8 pin 1 to GND.
+Add net Net-(LED8-A).
+Connected LED8 pin 2 to Net-(LED8-A).
+Added BT1 (footprint 'Battery:BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032').
+Added R1 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R1.
+Changed R1 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R1 symbol association from  to /4e778b8f-7300-4d9a-bb62-7484eb3623a7.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to Net-(J1-Pin_4).
+Connected R1 pin 2 to Net-(LED1-A).
+Changed REF** reference designator to BT1.
+Added R2 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R2.
+Changed R2 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R2 symbol association from  to /4aa16ac9-658f-4ac4-97c5-30be2f493d2e.
+Updated R2 fields.
+Updated R2 sheetname to '/'.
+Updated R2 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R2 footprint filters to 'R_*'.
+Connected R2 pin 2 to Net-(LED2-A).
+Connected R2 pin 1 to Net-(J1-Pin_4).
+Changed BT1 value from BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032 to CR2032.
+Added R3 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R3.
+Changed R3 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R3 symbol association from  to /811c8d03-902b-452a-8ecf-3d82482938e6.
+Updated R3 fields.
+Updated R3 sheetname to '/'.
+Updated R3 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R3 footprint filters to 'R_*'.
+Connected R3 pin 2 to Net-(LED3-A).
+Connected R3 pin 1 to Net-(J1-Pin_1).
+Updated BT1 symbol association from  to /b667f951-94ce-48d5-8460-42427e4b1fe7.
+Added R4 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R4.
+Changed R4 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R4 symbol association from  to /82c4ca03-f24d-4174-bd71-d86dbff08e0b.
+Updated R4 fields.
+Updated R4 sheetname to '/'.
+Updated R4 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R4 footprint filters to 'R_*'.
+Connected R4 pin 2 to Net-(LED4-A).
+Connected R4 pin 1 to Net-(J1-Pin_1).
+Updated BT1 fields.
+Added R5 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R5.
+Changed R5 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R5 symbol association from  to /c3272747-035d-4960-bc64-0d33c89d5757.
+Updated R5 fields.
+Updated R5 sheetname to '/'.
+Updated R5 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R5 footprint filters to 'R_*'.
+Connected R5 pin 2 to Net-(LED5-A).
+Connected R5 pin 1 to Net-(J1-Pin_3).
+Updated BT1 sheetname to '/'.
+Added R6 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Updated BT1 sheetfile to 'Heart PCB.kicad_sch'.
+Changed R6 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R6 symbol association from  to /d3f1b3ff-7699-42ca-a27e-1ec2082d706b.
+Updated R6 fields.
+Updated R6 sheetname to '/'.
+Updated R6 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R6 footprint filters to 'R_*'.
+Connected R6 pin 2 to Net-(LED6-A).
+Connected R6 pin 1 to Net-(J1-Pin_3).
+Add net +3V0.
+Added R7 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R7.
+Changed R7 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R7 symbol association from  to /03e6ac67-a50a-4696-82ed-414f049c70c8.
+Updated R7 fields.
+Updated R7 sheetname to '/'.
+Updated R7 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R7 footprint filters to 'R_*'.
+Add net Net-(U1-XTAL1/PB3).
+Connected R7 pin 1 to Net-(U1-XTAL1/PB3).
+Connected R7 pin 2 to Net-(LED7-A).
+Connected BT1 pin 1 to +3V0.
+Added R8 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R8.
+Changed R8 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal to 220.
+Updated R8 symbol association from  to /45acb6f1-b255-4272-99c2-63771938c918.
+Updated R8 fields.
+Updated R8 sheetname to '/'.
+Updated R8 sheetfile to 'Heart PCB.kicad_sch'.
+Updated R8 footprint filters to 'R_*'.
+Connected R8 pin 1 to Net-(U1-XTAL1/PB3).
+Connected R8 pin 2 to Net-(LED8-A).
+Updated LED8 symbol association from  to /7eff8b96-0f70-4ac4-aa11-b352dcb60c05.
+Added SW1 (footprint 'Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q').
+Changed REF** reference designator to SW1.
+Changed SW1 value from SW_Slide_SPDT_Straight_CK_OS102011MS2Q to SW_SPDT.
+Updated SW1 symbol association from  to /3e00c678-e0d9-40e2-a237-d0204338950d.
+Updated SW1 fields.
+Updated SW1 sheetname to '/'.
+Updated SW1 sheetfile to 'Heart PCB.kicad_sch'.
+Connected SW1 pin 2 to +3V0.
+Add net unconnected-(SW1-C-Pad3).
+Connected SW1 pin 3 to unconnected-(SW1-C-Pad3).
+Connected SW1 pin 1 to +3V0.
+Add net GND.
+Added U1 (footprint 'Package_DIP:DIP-8_W7.62mm').
+Changed REF** reference designator to U1.
+Changed U1 value from DIP-8_W7.62mm to ATtiny85-20P.
+Updated U1 symbol association from  to /438c47ed-9d4f-4e40-b4c6-397aa7459d7f.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 sheetfile to 'Heart PCB.kicad_sch'.
+Updated U1 footprint filters to 'DIP*W7.62mm*'.
+Connected U1 pin 6 to Net-(J1-Pin_1).
+Add net unconnected-(U1-XTAL2/PB4-Pad3).
+Connected U1 pin 3 to unconnected-(U1-XTAL2/PB4-Pad3).
+Connected U1 pin 8 to +3V0.
+Connected U1 pin 5 to Net-(J1-Pin_4).
+Connected U1 pin 4 to GND.
+Connected U1 pin 2 to Net-(U1-XTAL1/PB3).
+Connected U1 pin 7 to Net-(J1-Pin_3).
+Connected U1 pin 1 to Net-(J1-Pin_5).
+
+
+Changed REF** reference designator to R6.
+
+
+Info: Total warnings: 0, errors: 0.
